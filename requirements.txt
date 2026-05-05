@@ -1,0 +1,2 @@
+numpy>=1.20
+primesense>=2.2.0.30

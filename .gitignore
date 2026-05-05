@@ -1,0 +1,38 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.Python
+
+# Virtual environments
+venv/
+.venv/
+env/
+ENV/
+
+# OpenNI2 redistributable binaries (download separately - see Redist/README.md)
+Redist/*.dll
+Redist/*.so
+Redist/*.dylib
+Redist/*.lib
+Redist/*.exp
+Redist/*.ini
+Redist/Drivers/
+Redist/OpenNI2/
+
+# TouchDesigner
+*.toe.bak
+*.toeexpand
+Backup/
+Local/
+*.tmp
+
+# OS / editor
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+*.swp
+*.swo
